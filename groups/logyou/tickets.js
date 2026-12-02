@@ -4,9 +4,8 @@
    how: lottery=抽選 / first=先着 / ""=不明。status: open / soon / closed / ""=不明（statusText はサイトの表記そのまま）。
    id は受付ごとに固定（アプリ側のチェック状態がこれに紐づく）。
 */
-window.LOGYOU_TICKETS_UPDATED = "2026-11-30";
+window.LOGYOU_TICKETS_UPDATED = "2026-12-02";
 window.LOGYOU_TICKETS = [
-  {"id": "2026-12-01-1|ぴあ|チケット", "ev": "2026-12-01-1", "name": "チケット", "how": "", "site": "ぴあ", "url": "https://t.pia.jp/pia/search_all.do?kw=BEEEEM+FEShttps://eplus.jp/sf/word/0000131445", "from": "", "to": "", "announce": "", "status": "", "statusText": "", "price": ""},
   {"id": "2026-12-05-1|ticketdive|チケット", "ev": "2026-12-05-1", "name": "チケット", "how": "", "site": "TicketDive", "url": "https://ticketdive.com/event/SPARK2026_winter", "from": "", "to": "", "announce": "", "status": "", "statusText": "", "price": ""},
   {"id": "2026-12-06-1|tiget|チケット", "ev": "2026-12-06-1", "name": "チケット", "how": "", "site": "tiget", "url": "https://tiget.net/events/534640", "from": "", "to": "", "announce": "", "status": "", "statusText": "", "price": ""},
   {"id": "2026-12-07-1|e|marquee祭vol186一般発売", "ev": "2026-12-07-1", "name": "MARQUEE祭Vol.186/一般発売", "how": "first", "site": "e+", "url": "https://eplus.jp/sf/detail/2029630001-P0030589P021001", "from": "2026-11-07T10:00", "to": "2026-12-06T23:59", "announce": "", "status": "open", "statusText": "先着", "price": ""},

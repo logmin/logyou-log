@@ -10,7 +10,7 @@
    ※公式カテゴリの LIVE / EVENT はどちらもライブ出演のため "LIVE" に寄せている。
      MAGAZINE（誌面掲載のみ）は収録しない。
 */
-window.TOITOITOI_SCHEDULE_UPDATED = "2026-12-01";
+window.TOITOITOI_SCHEDULE_UPDATED = "2026-12-02";
 window.TOITOITOI_SCHEDULE = [
   // ===== 2025-04 =====
   { id:"2025-04-04-1", date:"2025-04-04", type:"LIVE",  title:"ッスッゴイライブ", venue:"EX THEATER ROPPONGI" },
@@ -319,6 +319,7 @@ window.TOITOITOI_SCHEDULE = [
   // ===== 2027-01 =====
   { id:"2027-01-09-1", date:"2027-01-09", type:"LIVE",  title:"対バン出演予定", venue:"" },
   { id:"2027-01-10-1", date:"2027-01-10", type:"LIVE",  title:"TOKYO GIRLS GIRLS", venue:"ステラボール", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1582/b1d8ee12657e66049356e4582c2f9d17.jpeg" },
+  { id:"2027-01-14-1", date:"2027-01-14", type:"LIVE",  title:"対バン出演予定", venue:"" },
   { id:"2027-01-16-1", date:"2027-01-16", type:"LIVE",  title:"対バン出演予定", venue:"" },
   { id:"2027-01-24-1", date:"2027-01-24", type:"LIVE",  title:"前垣さら生誕祭2027", venue:"表参道GROUND" },
   { id:"2027-01-26-1", date:"2027-01-26", type:"LIVE",  title:"KAWAII PARTY CIRCUIT DX", venue:"渋谷周辺サーキット(全12会場)", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1582/81384b45e8ffa35f1adc2d8069202fbb.png" },
