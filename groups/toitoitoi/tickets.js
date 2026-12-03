@@ -4,11 +4,8 @@
    how: lottery=抽選 / first=先着 / ""=不明。status: open / soon / closed / ""=不明（statusText はサイトの表記そのまま）。
    id は受付ごとに固定（アプリ側のチェック状態がこれに紐づく）。
 */
-window.TOITOITOI_TICKETS_UPDATED = "2026-12-02";
+window.TOITOITOI_TICKETS_UPDATED = "2026-12-03";
 window.TOITOITOI_TICKETS = [
-  {"id": "2026-12-02-1|e|先行予約", "ev": "2026-12-02-1", "name": "先行予約", "how": "lottery", "site": "e+", "url": "http://eplus.jp/marquee-matsuri/", "from": "2026-10-16T12:00", "to": "2026-10-25T23:59", "announce": "", "status": "closed", "statusText": "", "price": ""},
-  {"id": "2026-12-02-1|e|一般発売", "ev": "2026-12-02-1", "name": "一般発売", "how": "first", "site": "e+", "url": "http://eplus.jp/marquee-matsuri/", "from": "2026-10-31T10:00", "to": "2026-12-01T18:00", "announce": "", "status": "closed", "statusText": "", "price": ""},
-  {"id": "2026-12-02-1|e|marquee祭vol185当日券受付", "ev": "2026-12-02-1", "name": "MARQUEE祭Vol.185/当日券受付", "how": "first", "site": "e+", "url": "https://eplus.jp/sf/detail/2029630001-P0030582P021001", "from": "2026-12-02T09:00", "to": "2026-12-02T21:45", "announce": "", "status": "open", "statusText": "先着", "price": ""},
   {"id": "2026-12-06-1|tiget|チケット", "ev": "2026-12-06-1", "name": "チケット", "how": "", "site": "tiget", "url": "https://tiget.net/events/534640", "from": "", "to": "", "announce": "", "status": "", "statusText": "", "price": ""},
   {"id": "2026-12-08-1|ローチケ|一般チケット", "ev": "2026-12-08-1", "name": "一般チケット", "how": "first", "site": "ローチケ", "url": "https://l-tike.com/mms/", "from": "2026-11-17T22:00", "to": "2026-12-07T23:59", "announce": "", "status": "open", "statusText": "", "price": ""},
   {"id": "2026-12-08-1|ローチケ|アップグレードチケット", "ev": "2026-12-08-1", "name": "アップグレードチケット", "how": "first", "site": "ローチケ", "url": "https://l-tike.com/mms/", "from": "2026-12-01T20:00", "to": "2026-12-07T23:59", "announce": "", "status": "open", "statusText": "", "price": ""},
