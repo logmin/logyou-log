@@ -4,9 +4,9 @@
    how: lottery=抽選 / first=先着 / ""=不明。status: open / soon / closed / ""=不明（statusText はサイトの表記そのまま）。
    id は受付ごとに固定（アプリ側のチェック状態がこれに紐づく）。
 */
-window.LOGYOU_TICKETS_UPDATED = "2026-12-08";
+window.LOGYOU_TICKETS_UPDATED = "2026-12-09";
 window.LOGYOU_TICKETS = [
-  {"id": "2026-12-17-1|e|チケット", "ev": "2026-12-17-1", "name": "チケット", "how": "", "site": "e+", "url": "https://eplus.jp/sf/word/0000131445", "from": "", "to": "", "announce": "", "status": "", "statusText": "", "price": ""},
+  {"id": "2026-12-17-1|e|marquee祭vol187一般発売", "ev": "2026-12-17-1", "name": "MARQUEE祭Vol.187/一般発売", "how": "first", "site": "e+", "url": "https://eplus.jp/sf/detail/2029630001-P0030581P021001", "from": "2026-11-14T10:00", "to": "2026-12-16T18:00", "announce": "", "status": "open", "statusText": "先着", "price": ""},
   {"id": "2026-12-20-1|tiget|チケット", "ev": "2026-12-20-1", "name": "チケット", "how": "", "site": "tiget", "url": "https://tiget.net/events/539818", "from": "", "to": "", "announce": "", "status": "", "statusText": "", "price": ""},
   {"id": "2026-12-26-1|ぴあ|一般発売afterxmasjoinビギナー後方スタンディング", "ev": "2026-12-26-1", "name": "一般発売 / AFTER X’MAS!! JOIN<ビギナー(後方スタンディング)>", "how": "first", "site": "ぴあ", "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2645713&rlsCd=001", "from": "2026-11-27T12:00", "to": "2026-12-25T23:59", "announce": "", "status": "open", "statusText": "販売期間中", "price": ""},
   {"id": "2026-12-26-1|ぴあ|一般発売afterxmasjoinプレミアムスタンディング", "ev": "2026-12-26-1", "name": "一般発売 / AFTER X’MAS!! JOIN<プレミアム(スタンディング)>", "how": "first", "site": "ぴあ", "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2645711&rlsCd=001", "from": "2026-11-27T12:00", "to": "2026-12-25T23:59", "announce": "", "status": "open", "statusText": "販売期間中", "price": ""},
