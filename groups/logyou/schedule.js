@@ -9,7 +9,7 @@
    ※公式は過去分を落とすため、行末に「公式未掲載（要確認）」がある項目は
      Eventernote（非公式のイベントDB）由来。出演可否は一次情報で未確認。
 */
-window.LOGYOU_SCHEDULE_UPDATED = "2026-12-03";
+window.LOGYOU_SCHEDULE_UPDATED = "2026-12-08";
 window.LOGYOU_SCHEDULE = [
   // ===== 2025-11（デビュー） =====
   { id:"2025-11-15-1", date:"2025-11-15", type:"LIVE",  title:"PEAK SPOT JOIN Vol.1（デビュー公演）", venue:"恵比寿LIQUIDROOM" },
@@ -248,16 +248,19 @@ window.LOGYOU_SCHEDULE = [
 
   // ===== 2027-01 =====
   { id:"2027-01-10-1", date:"2027-01-10", type:"LIVE",  title:"TOKYO GIRLS GIRLS", venue:"ステラボール", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/a622dae48e609957eba90dfe61d355cd.png" },
+  { id:"2027-01-12-1", date:"2027-01-12", type:"LIVE",  title:"log Days Vol.1〜 新しいが始まるよ〜", venue:"SHIBUYA PLEASURE PLEASURE" },
   { id:"2027-01-26-1", date:"2027-01-26", type:"LIVE",  title:"KAWAII PARTY CIRCUIT DX", venue:"渋谷周辺サーキット(全12会場)", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/b38195e52029a6766c36190c8ec57427.jpeg" },
 
 
   // ===== 2027-02 =====
+  { id:"2027-02-01-1", date:"2027-02-01", type:"LIVE",  title:"log Days Vol.2", venue:"代官山UNIT" },
   { id:"2027-02-12-1", date:"2027-02-12", type:"OTHER", title:"🩷小浜菜摘 BIRTHDAY🩷", venue:"" },
 
 
   // ===== 2027-03 =====
   { id:"2027-03-13-1", date:"2027-03-13", type:"LIVE",  title:"IDORISE!! FESTIVAL 2027", venue:"Spotify O-EAST、Spotify O-WEST、Spotify O-nest、Spotify O-Crest、duo MUSIC EXCHANGE、Veats Shibuya、WOMB、club asia、LOFT9 Shibuya、SHIBUYA RING (※10会場連動)", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/6fa02a1937a9d073d136fb50fee2cb61.jpg" },
   { id:"2027-03-14-1", date:"2027-03-14", type:"LIVE",  title:"IDORISE!! FESTIVAL 2027", venue:"Spotify O-EAST、Spotify O-WEST、Spotify O-nest、Spotify O-Crest、duo MUSIC EXCHANGE、Veats Shibuya、WOMB、club asia、LOFT9 Shibuya、SHIBUYA RING (※10会場連動)", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/6fa02a1937a9d073d136fb50fee2cb61.jpg" },
+  { id:"2027-03-21-1", date:"2027-03-21", type:"LIVE",  title:"log Days Vol.3", venue:"渋谷DIVE" },
   { id:"2027-03-28-1", date:"2027-03-28", type:"LIVE",  title:"BERRY IDOL FESTIVAL 2027 supported by NTTドコモ", venue:"ライトキューブ宇都宮 中ホール（栃木）", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/1b5140a07a8482447eac1d764cd4f8b9.jpg" },
 
 
