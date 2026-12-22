@@ -10,7 +10,7 @@
    ※公式カテゴリの LIVE / EVENT はどちらもライブ出演のため "LIVE" に寄せている。
      MAGAZINE（誌面掲載のみ）は収録しない。
 */
-window.TOITOITOI_SCHEDULE_UPDATED = "2026-12-15";
+window.TOITOITOI_SCHEDULE_UPDATED = "2026-12-22";
 window.TOITOITOI_SCHEDULE = [
   // ===== 2025-04 =====
   { id:"2025-04-04-1", date:"2025-04-04", type:"LIVE",  title:"ッスッゴイライブ", venue:"EX THEATER ROPPONGI" },
@@ -326,6 +326,7 @@ window.TOITOITOI_SCHEDULE = [
 
 
   // ===== 2027-02 =====
+  { id:"2027-02-02-1", date:"2027-02-02", type:"LIVE",  title:"ツインテールフェス2027", venue:"渋谷サーキット", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1582/e579d41e07364aa79f8587833f8d0928.jpeg" },
   { id:"2027-02-06-1", date:"2027-02-06", type:"LIVE",  title:"萩田こころ生誕祭2027", venue:"表参道GROUND" },
 
 
