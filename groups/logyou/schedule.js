@@ -9,7 +9,7 @@
    ※公式は過去分を落とすため、行末に「公式未掲載（要確認）」がある項目は
      Eventernote（非公式のイベントDB）由来。出演可否は一次情報で未確認。
 */
-window.LOGYOU_SCHEDULE_UPDATED = "2026-12-15";
+window.LOGYOU_SCHEDULE_UPDATED = "2026-12-31";
 window.LOGYOU_SCHEDULE = [
   // ===== 2025-11（デビュー） =====
   { id:"2025-11-15-1", date:"2025-11-15", type:"LIVE",  title:"PEAK SPOT JOIN Vol.1（デビュー公演）", venue:"恵比寿LIQUIDROOM" },
@@ -250,11 +250,14 @@ window.LOGYOU_SCHEDULE = [
   { id:"2027-01-09-1", date:"2027-01-09", type:"LIVE",  title:"SDGs推進 TGC しずおか 2027", venue:"ツインメッセ静岡 北館大展示場（静岡）", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/acb0da784cec72f94d7a6a4836c7974f.png" },
   { id:"2027-01-10-1", date:"2027-01-10", type:"LIVE",  title:"TOKYO GIRLS GIRLS", venue:"ステラボール", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/a622dae48e609957eba90dfe61d355cd.png" },
   { id:"2027-01-12-1", date:"2027-01-12", type:"LIVE",  title:"log Days Vol.1〜 新しいが始まるよ〜", venue:"SHIBUYA PLEASURE PLEASURE" },
+  { id:"2027-01-23-1", date:"2027-01-23", type:"LIVE",  title:"sound stock Vol.24", venue:"LIQUIDROOM", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/0d24c6a5665b65a0641b0da9c346202d.jpg" },
+  { id:"2027-01-24-1", date:"2027-01-24", type:"LIVE",  title:"TOKYO HYPE GIRLS!!", venue:"新宿住友ホール/ Music Restaurant APEXIA 含む他複数会場" },
   { id:"2027-01-26-1", date:"2027-01-26", type:"LIVE",  title:"KAWAII PARTY CIRCUIT DX", venue:"渋谷周辺サーキット(全12会場)", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/b38195e52029a6766c36190c8ec57427.jpeg" },
 
 
   // ===== 2027-02 =====
   { id:"2027-02-01-1", date:"2027-02-01", type:"LIVE",  title:"log Days Vol.2", venue:"代官山UNIT" },
+  { id:"2027-02-09-1", date:"2027-02-09", type:"LIVE",  title:"MARQUEE祭 Vol.190", venue:"duo MUSIC EXCHANGE", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/f48fc7947127c1569984d8cdd1299d01.jpg" },
   { id:"2027-02-12-1", date:"2027-02-12", type:"OTHER", title:"🩷小浜菜摘 BIRTHDAY🩷", venue:"" },
   { id:"2027-02-12-2", date:"2027-02-12", type:"LIVE",  title:"log you 小浜菜摘 生誕祭 2027", venue:"Spotify O-WEST", image:"https://d1rjcmiyngzjnh.cloudfront.net/prod/public/fcopen/contents/live_information/1955/4639f73338300d86412f4133bd6cb090.png" },
 
